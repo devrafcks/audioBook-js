@@ -1,0 +1,36 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #1a3a1a;
+    font-family: Arial, sans-serif;
+    color: #f0e6d2;
+    margin: 0;
+}
+
+.player {
+    text-align: center;
+}
+
+.player img {
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.controls {
+    margin-top: 20px;
+}
+
+.controls i {
+    font-size: 30px;
+    margin: 0 20px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.controls i:hover {
+    transform: scale(1.2);
+}
